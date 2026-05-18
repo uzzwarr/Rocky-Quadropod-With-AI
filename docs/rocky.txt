@@ -1,0 +1,7 @@
+export AI_API_KEY=""
+export ROCKY_IP="192.***.***.****"
+export VOSK_MODEL="./vosk-model-small-uk-v3-small"
+
+python3 rocky_companion.py
+
+python rocky_companion.py --voice onyx 

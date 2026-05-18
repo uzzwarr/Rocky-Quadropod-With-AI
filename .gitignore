@@ -1,0 +1,58 @@
+ macOS
+.DS_Store
+._*
+.Spotlight-V100
+.Trashes
+ 
+# Windows
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+ 
+# Linux
+*~
+.directory
+ 
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+*.egg-info/
+.venv/
+venv/
+env/
+ENV/
+.pytest_cache/
+ 
+# Vosk models (large, download separately)
+vosk-model-*/
+*.zip
+ 
+# Audio temp files
+*.wav
+*.mp3
+*.tmp
+ 
+# Arduino build artifacts
+build/
+*.hex
+*.bin
+*.elf
+ 
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+ 
+# Environment / secrets
+.env
+.envrc
+secrets.json
+*.key
+ 
+# OpenAI / API logs
+openai_log.txt
+api_*.json
